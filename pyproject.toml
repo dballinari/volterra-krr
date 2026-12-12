@@ -21,7 +21,7 @@ classifiers = [
 dependencies = ["numpy>=1.21", "scipy>=1.7", "scikit-learn>=1.0"]
 
 [project.optional-dependencies]
-test = ["pytest>=7"]
+test = ["pytest>=7", "pytest-cov>=4"]
 
 [tool.hatch.version]
 path = "src/volterra_krr/__init__.py"
