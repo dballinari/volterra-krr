@@ -1,5 +1,12 @@
 # volterra-krr
 
+[![CI](https://github.com/dballinari/volterra-krr/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dballinari/volterra-krr/actions/workflows/ci.yml)
+[![coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/dballinari/volterra-krr/badges/coverage.json)](https://github.com/dballinari/volterra-krr/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/volterra-krr)](https://pypi.org/project/volterra-krr/)
+[![Python versions](https://img.shields.io/python/required-version-toml?tomlFilePath=https://raw.githubusercontent.com/dballinari/volterra-krr/main/pyproject.toml&label=python)](https://pypi.org/project/volterra-krr/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/dballinari/volterra-krr/blob/main/LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2412.09800-b31b1b)](https://arxiv.org/abs/2412.09800)
+
 Kernel ridge regression with the **Volterra reservoir kernel**, as used in
 *Infinite-dimensional next-generation reservoir computing* by L. Grigoryeva,
 H. L. J. Ting and J.-P. Ortega ([arXiv:2412.09800](https://arxiv.org/abs/2412.09800)).
